@@ -133,5 +133,5 @@ Dirilis di bawah lisensi [MIT](LICENSE).
 
 ## 👤 Penulis
 
-**\<Nama Anda\>** — NRP \<isi\> — \<email/institusi\>
+**\<Wahyu Nur Hidayat\>** — NRP \<1225800001\> — \<email/institusi\>
 Politeknik Elektronika Negeri Surabaya (PENS).
